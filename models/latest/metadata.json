@@ -1,0 +1,32 @@
+{
+  "model_version": "v20261216_123216",
+  "trained_at": "2026-12-16T12:32:16.980181+00:00",
+  "n_samples": 553,
+  "silhouette_score": 0.521973,
+  "davies_bouldin": 0.880663,
+  "anomaly_rate": 0.030741,
+  "psi_drift": 0.191327,
+  "cluster_names": {
+    "1": "Low-Altitude / Approach",
+    "0": "Climb / Descent",
+    "2": "Cruising"
+  },
+  "best_params": {
+    "kmeans": {
+      "k": 3
+    },
+    "isoforest": {
+      "n_estimators": 150,
+      "max_samples": 0.85,
+      "contamination": 0.03
+    }
+  },
+  "feature_columns": [
+    "baro_altitude",
+    "velocity",
+    "vertical_rate",
+    "speed_altitude_ratio",
+    "abs_vertical_rate"
+  ],
+  "status": "APPROVED"
+}
