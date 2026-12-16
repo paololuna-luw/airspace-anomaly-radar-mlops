@@ -41,6 +41,8 @@ jobs:
         run: python -m src.train
 
       - name: Run test suite
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
         run: pytest -v
 
       - name: Commit and push updated model artifacts
@@ -48,9 +50,9 @@ jobs:
           if [[ -n "$(git status --porcelain models/latest/)" ]]; then
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
-            git pull --rebase origin main
             git add models/latest/
             git commit -m "chore(mlops): automated model retrain"
+            git pull --rebase origin main
             git push
           else
             echo "No changes in models/latest/."
