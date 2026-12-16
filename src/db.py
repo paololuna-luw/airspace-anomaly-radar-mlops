@@ -17,12 +17,14 @@ load_dotenv()
 
 
 def get_database_url() -> str:
-    """Resolve DATABASE_URL from environment with SQLite fallback."""
+    """Resolve DATABASE_URL from environment with SQLite fallback and psycopg2 driver normalization."""
     url = os.getenv("DATABASE_URL", "").strip()
     if not url:
         return "sqlite:///local_airspace.db"
     if url.startswith("postgres://"):
-        url = "postgresql://" + url[len("postgres://") :]
+        url = "postgresql+psycopg2://" + url[len("postgres://") :]
+    elif url.startswith("postgresql://"):
+        url = "postgresql+psycopg2://" + url[len("postgresql://") :]
     return url
 
 
