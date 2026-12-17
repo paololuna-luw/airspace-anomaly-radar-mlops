@@ -1,15 +1,15 @@
 {
-  "model_version": "v20261217_123500",
-  "trained_at": "2026-12-17T12:35:00.092387+00:00",
-  "n_samples": 4602,
-  "silhouette_score": 0.55659,
-  "davies_bouldin": 0.792808,
-  "anomaly_rate": 0.030204,
-  "psi_drift": 0.03456,
+  "model_version": "v20261217_215304",
+  "trained_at": "2026-12-17T21:53:04.809655+00:00",
+  "n_samples": 5000,
+  "silhouette_score": 0.556058,
+  "davies_bouldin": 0.784797,
+  "anomaly_rate": 0.03,
+  "psi_drift": 0.021632,
   "cluster_names": {
-    "3": "Low-Altitude / Approach",
+    "1": "Low-Altitude / Approach",
     "2": "Mid-Altitude / Transition",
-    "1": "Standard Cruise",
+    "3": "Standard Cruise",
     "0": "High-Altitude Cruise"
   },
   "best_params": {
@@ -18,7 +18,7 @@
     },
     "isoforest": {
       "n_estimators": 150,
-      "max_samples": 0.7,
+      "max_samples": 0.85,
       "contamination": 0.03
     }
   },
