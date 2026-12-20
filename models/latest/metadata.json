@@ -1,11 +1,11 @@
 {
-  "model_version": "v20261219_205822",
-  "trained_at": "2026-12-19T20:58:22.390179+00:00",
+  "model_version": "v20261220_035947",
+  "trained_at": "2026-12-20T03:59:47.617848+00:00",
   "n_samples": 5000,
-  "silhouette_score": 0.559289,
-  "davies_bouldin": 0.777776,
+  "silhouette_score": 0.561418,
+  "davies_bouldin": 0.788514,
   "anomaly_rate": 0.03,
-  "psi_drift": 0.035032,
+  "psi_drift": 0.029716,
   "cluster_names": {
     "1": "Low-Altitude / Approach",
     "2": "Mid-Altitude / Transition",
@@ -18,7 +18,7 @@
     },
     "isoforest": {
       "n_estimators": 150,
-      "max_samples": 0.85,
+      "max_samples": 1.0,
       "contamination": 0.03
     }
   },
