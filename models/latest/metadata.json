@@ -1,15 +1,15 @@
 {
-  "model_version": "v20261231_052716",
-  "trained_at": "2026-12-31T05:27:16.643714+00:00",
+  "model_version": "v20261231_140046",
+  "trained_at": "2026-12-31T14:00:46.237738+00:00",
   "n_samples": 5000,
-  "silhouette_score": 0.565682,
-  "davies_bouldin": 0.811387,
+  "silhouette_score": 0.568715,
+  "davies_bouldin": 0.82053,
   "anomaly_rate": 0.03,
-  "psi_drift": 0.019516,
+  "psi_drift": 0.021243,
   "cluster_names": {
-    "1": "Low-Altitude / Approach",
-    "2": "Mid-Altitude / Transition",
-    "3": "Standard Cruise",
+    "3": "Low-Altitude / Approach",
+    "1": "Mid-Altitude / Transition",
+    "2": "Standard Cruise",
     "0": "High-Altitude Cruise"
   },
   "best_params": {
